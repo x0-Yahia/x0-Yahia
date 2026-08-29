@@ -1,13 +1,6 @@
 # Hi, I'm Yahia Mohamed 👋
 
-<p align="center">
-  <a href="YOUR_LINKEDIN_LINK">
-    <img src="https://www.linkedin.com/in/yahiamohmed/" />
-  </a>
-  <a href="YOUR_INSTAGRAM_LINK">
-    <img src="https://www.instagram.com/yahiamohmed__/" />
-  </a>
-</p>
+<p align="center"> <a href="https://www.linkedin.com/in/yahiamohmed/"> <img src="https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin&logoColor=white" /> </a> <a href="https://www.instagram.com/yahiamohmed__/"> <img src="https://img.shields.io/badge/Instagram-Profile-E4405F?logo=instagram&logoColor=white" /> </a>  </p>
 
  High School Student | Front-End Developer | Aspiring Data Analyst
 
